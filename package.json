@@ -1,0 +1,51 @@
+{
+  "name": "employee-attendence",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.11.0",
+    "axios": "^1.13.2",
+    "baseline-browser-mapping": "^2.8.32",
+    "bcryptjs": "^3.0.3",
+    "browserslist": "^4.28.0",
+    "caniuse-lite": "^1.0.30001757",
+    "clsx": "^2.1.1",
+    "cors": "^2.8.5",
+    "date-fns": "^4.1.0",
+    "dotenv": "^17.2.3",
+    "electron-to-chromium": "^1.5.262",
+    "escalade": "^3.2.0",
+    "express": "^5.1.0",
+    "fraction.js": "^5.3.4",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "lucide-react": "^0.555.0",
+    "mongoose": "^8.20.1",
+    "morgan": "^1.10.1",
+    "nanoid": "^3.3.11",
+    "node-releases": "^2.0.27",
+    "normalize-range": "^0.1.2",
+    "picocolors": "^1.1.1",
+    "postcss-value-parser": "^4.2.0",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.9.6",
+    "recharts": "^3.5.1",
+    "source-map-js": "^1.2.1",
+    "tailwind-merge": "^3.4.0",
+    "update-browserslist-db": "^1.1.4"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "autoprefixer": "^10.4.22",
+    "nodemon": "^3.1.11",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.17"
+  }
+}
